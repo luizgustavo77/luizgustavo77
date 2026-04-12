@@ -1,0 +1,8 @@
+title = "Gitleaks config for luizgustavo77 portfolio"
+
+[allowlist]
+  description = "Ignore vendored libraries and example files"
+  paths = [
+    '''assets/vendor/.*''',
+    '''examples/.*'''
+  ]
