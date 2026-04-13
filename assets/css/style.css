@@ -4,15 +4,27 @@
 body {
   font-family: "Open Sans", sans-serif;
   color: #272829;
+  line-height: 1.6;
+  background: #ffffff;
 }
 
 a {
-  color: #149ddd;
+  color: #0f6f9f;
 }
 
 a:hover {
-  color: #37b3ed;
+  color: #0b567b;
   text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn-scroll:focus-visible,
+.mobile-nav-toggle:focus-visible,
+.about .list-group-item:focus-visible,
+.nav-menu a:focus-visible {
+  outline: 3px solid #0f6f9f;
+  outline-offset: 3px;
 }
 
 h1,
@@ -228,7 +240,7 @@ h6 {
 
 #hero:before {
   content: "";
-  background: rgba(5, 13, 24, 0.55);
+  background: rgba(5, 13, 24, 0.68);
   position: absolute;
   bottom: 0;
   top: 0;
@@ -241,20 +253,21 @@ h6 {
   position: relative;
   z-index: 2;
   min-width: 300px;
+  max-width: 840px;
   margin-left: 5rem;
 }
 
 #hero h1 {
-  margin: 0 0 10px 0;
+  margin: 0 0 14px 0;
   font-size: 64px;
   font-weight: 700;
-  line-height: 56px;
+  line-height: 1.12;
   color: #fff;
 }
 
 #hero p {
   color: #fff;
-  margin-bottom: 50px;
+  margin-bottom: 20px;
   font-size: 26px;
   font-family: "Poppins", sans-serif;
 }
@@ -281,9 +294,13 @@ h6 {
 
 #hero .hero-lead {
   max-width: 720px;
-  margin-bottom: 26px;
-  font-size: 18px;
-  line-height: 1.7;
+  margin-bottom: 18px;
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+#hero .hero-typed {
+  margin-bottom: 28px;
 }
 
 #hero .hero-actions {
@@ -300,7 +317,7 @@ h6 {
   min-height: 44px;
   padding: 11px 18px;
   border-radius: 999px;
-  background: #0d6f9f;
+  background: #0b5d87;
   color: #fff;
   font-size: 15px;
   font-weight: 600;
@@ -310,7 +327,7 @@ h6 {
 #hero .btn-scroll:hover,
 #hero .btn-scroll:focus {
   color: #fff;
-  background: #09597f;
+  background: #084766;
   transform: translateY(-1px);
 }
 
@@ -391,6 +408,9 @@ section {
 }
 
 .section-title p {
+  max-width: 920px;
+  color: #364150;
+  line-height: 1.75;
   margin-bottom: 0;
 }
 
@@ -433,9 +453,9 @@ section {
   height: 100%;
   padding: 22px;
   border-radius: 10px;
-  background: #f5f8fd;
-  border: 1px solid #dfe9f6;
-  box-shadow: 0 6px 18px rgba(15, 40, 68, 0.06);
+  background: #ffffff;
+  border: 1px solid #d2e2f3;
+  box-shadow: 0 8px 18px rgba(15, 40, 68, 0.08);
 }
 
 .focus-card h3 {
@@ -556,7 +576,7 @@ section {
   line-height: 20px;
   font-size: 16px;
   font-weight: 600;
-  text-transform: uppercase;
+  text-transform: none;
   font-family: "Poppins", sans-serif;
   color: #050d18;
   margin-bottom: 10px;
@@ -857,6 +877,11 @@ section {
   background: #fff;
   width: 100%;
   box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.12);
+}
+
+.contact .info a {
+  color: inherit;
+  display: block;
 }
 
 .contact .info i {
@@ -1202,21 +1227,27 @@ section {
 --------------------------------------------------------------*/
 .about .list-group-item {
   border: none;
-  padding: 6px 12px;
+  padding: 9px 12px;
   font-size: 14px;
+  color: #1f2d3d;
   background: transparent;
+  border-radius: 4px;
 }
 
 .about .list-group-item.active,
 .about .list-group-item:hover {
-  background: #0d6f9f;
+  background: #0b5d87;
   color: #fff;
-  border-radius: 4px;
+}
+
+.about .list-group-item:focus-visible {
+  color: #fff;
+  background: #0b5d87;
 }
 
 .about .tab-content .list-group-item {
-  background: #f8f9fa;
-  margin-bottom: 2px;
+  background: #f7fafc;
+  margin-bottom: 6px;
   border-radius: 3px;
   font-size: 14px;
   padding: 8px 14px;
@@ -1236,8 +1267,17 @@ section {
 # Mobile — skills stack vertically
 --------------------------------------------------------------*/
 @media (max-width: 768px) {
+  section {
+    padding: 52px 0;
+  }
+
+  .section-title {
+    padding-bottom: 20px;
+  }
+
   .about .about-focus {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .about .row > .col-6,
@@ -1252,10 +1292,43 @@ section {
   }
 
   .about .tab-content {
-    margin-top: 10px;
+    margin-top: 12px;
   }
 
   .about .list-group-item {
     white-space: normal;
+  }
+
+  #hero .hero-container {
+    margin-left: 0;
+    padding: 0 20px;
+  }
+
+  #hero .hero-eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.06em;
+  }
+
+  #hero .hero-lead,
+  #hero .hero-typed {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  #hero .hero-actions {
+    width: 100%;
+    gap: 10px;
+  }
+
+  #hero .btn-scroll {
+    width: 100%;
+  }
+
+  .resume .resume-item {
+    padding-left: 16px;
+  }
+
+  .contact .info {
+    padding: 20px 18px;
   }
 }
