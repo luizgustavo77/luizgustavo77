@@ -1,9 +1,14 @@
-<img align="right" src="https://raw.githubusercontent.com/luizgustavo77/luizgustavo77/master/assets/img/HomeOffice.gif" width="350"/>
+# Luiz Gustavo de Freitas
 
-# 🚀 **IT Analyst**  
-> 💻 Learn more about my career through my [**portfolio**](https://luizgustavo77.github.io/luizgustavo77/index.html)
+![Ilustracao de ambiente de trabalho remoto](https://raw.githubusercontent.com/luizgustavo77/luizgustavo77/master/assets/img/HomeOffice.gif)
 
-#### Here are some key areas that define my daily work:  
-- 🔭 Currently focused on development with C# and .NET  
-- ⚡ Passionate about coffee, music, anime, and collecting action figures  
-- 🌱 Currently exploring **Blazor** with an emphasis on WebAssembly apps, automation using **Azure DevOps** for continuous delivery pipelines, and process management for IT departments  
+Portfólio pessoal com foco em arquitetura de software, engenharia cloud-native, DevSecOps, observabilidade e uso pragmático de IA para acelerar engenharia.
+
+Portfólio online: [luizgustavo77.github.io/luizgustavo77/index.html](https://luizgustavo77.github.io/luizgustavo77/index.html)
+
+## Principais frentes
+
+- C# / .NET e arquitetura de software
+- AWS, plataformas cloud-native e infraestrutura
+- DevSecOps, CI/CD e observabilidade
+- IA aplicada à produtividade de engenharia

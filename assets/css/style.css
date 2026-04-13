@@ -93,6 +93,14 @@ h6 {
   text-decoration: none;
 }
 
+#header .profile .profile-role {
+  margin: 12px 18px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  color: #c7cfdb;
+}
+
 #header .profile .social-links a {
   font-size: 18px;
   display: inline-block;
@@ -258,6 +266,64 @@ h6 {
   border-bottom: 3px solid #149ddd;
 }
 
+#hero .hero-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(20, 157, 221, 0.18);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+#hero .hero-lead {
+  max-width: 720px;
+  margin-bottom: 26px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+#hero .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+#hero .btn-scroll {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  min-height: 44px;
+  padding: 11px 18px;
+  border-radius: 999px;
+  background: #0d6f9f;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+#hero .btn-scroll:hover,
+#hero .btn-scroll:focus {
+  color: #fff;
+  background: #09597f;
+  transform: translateY(-1px);
+}
+
+#hero .btn-scroll-secondary {
+  background: rgba(4, 11, 20, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+#hero .btn-scroll-secondary:hover,
+#hero .btn-scroll-secondary:focus {
+  background: rgba(4, 11, 20, 0.92);
+}
+
 @media (min-width: 1024px) {
   #hero {
     background-attachment: fixed;
@@ -274,6 +340,17 @@ h6 {
     font-size: 18px;
     line-height: 24px;
     margin-bottom: 30px;
+  }
+
+  #hero .hero-container {
+    margin-left: 0;
+    padding: 0 24px;
+  }
+
+  #hero .hero-lead,
+  #hero p {
+    font-size: 16px;
+    line-height: 1.6;
   }
 }
 
@@ -343,6 +420,33 @@ section {
 
 .about .content p:last-child {
   margin-bottom: 0;
+}
+
+.about-focus {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+}
+
+.focus-card {
+  height: 100%;
+  padding: 22px;
+  border-radius: 10px;
+  background: #f5f8fd;
+  border: 1px solid #dfe9f6;
+  box-shadow: 0 6px 18px rgba(15, 40, 68, 0.06);
+}
+
+.focus-card h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.focus-card p {
+  margin-bottom: 0;
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 /*--------------------------------------------------------------
@@ -1105,7 +1209,7 @@ section {
 
 .about .list-group-item.active,
 .about .list-group-item:hover {
-  background: #149ddd;
+  background: #0d6f9f;
   color: #fff;
   border-radius: 4px;
 }
@@ -1116,6 +1220,7 @@ section {
   border-radius: 3px;
   font-size: 14px;
   padding: 8px 14px;
+  line-height: 1.6;
 }
 
 /*--------------------------------------------------------------
@@ -1131,7 +1236,13 @@ section {
 # Mobile — skills stack vertically
 --------------------------------------------------------------*/
 @media (max-width: 768px) {
-  .about .row > .col-6 {
+  .about .about-focus {
+    grid-template-columns: 1fr;
+  }
+
+  .about .row > .col-6,
+  .about .row > .col-lg-5,
+  .about .row > .col-lg-7 {
     flex: 0 0 100%;
     max-width: 100%;
   }
@@ -1142,5 +1253,9 @@ section {
 
   .about .tab-content {
     margin-top: 10px;
+  }
+
+  .about .list-group-item {
+    white-space: normal;
   }
 }
