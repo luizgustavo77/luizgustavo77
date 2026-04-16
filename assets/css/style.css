@@ -125,13 +125,14 @@ h6 {
   text-align: center;
   width: 36px;
   height: 36px;
-  transition: 0.3s;
+  transition: background 0.25s ease-in-out, transform 0.2s ease-in-out;
 }
 
 #header .profile .social-links a:hover {
   background: #149ddd;
   color: #fff;
   text-decoration: none;
+  transform: translateY(-2px);
 }
 
 #main {
@@ -173,8 +174,9 @@ h6 {
   color: #a8a9b4;
   padding: 12px 15px;
   margin-bottom: 8px;
-  transition: 0.3s;
+  transition: color 0.2s ease-in-out, border-color 0.2s ease-in-out;
   font-size: 15px;
+  border-left: 3px solid transparent;
 }
 
 .nav-menu a i {
@@ -188,6 +190,7 @@ h6 {
 .nav-menu li:hover>a {
   text-decoration: none;
   color: #fff;
+  border-left-color: #149ddd;
 }
 
 .nav-menu a:hover i,
@@ -405,6 +408,11 @@ section {
   background: #149ddd;
   bottom: 0;
   left: 0;
+  transition: width 0.3s ease;
+}
+
+.section-title:hover h2::after {
+  width: 80px;
 }
 
 .section-title p {
@@ -456,6 +464,12 @@ section {
   background: #ffffff;
   border: 1px solid #d2e2f3;
   box-shadow: 0 8px 18px rgba(15, 40, 68, 0.08);
+  transition: box-shadow 0.25s ease-in-out, transform 0.25s ease-in-out;
+}
+
+.focus-card:hover {
+  box-shadow: 0 14px 32px rgba(15, 40, 68, 0.14);
+  transform: translateY(-3px);
 }
 
 .focus-card h3 {
@@ -563,6 +577,8 @@ section {
   margin-top: 20px;
   margin-bottom: 20px;
   color: #050d18;
+  padding-left: 10px;
+  border-left: 4px solid #149ddd;
 }
 
 .resume .resume-item {
@@ -583,12 +599,15 @@ section {
 }
 
 .resume .resume-item h5 {
-  font-size: 16px;
+  font-size: 13px;
   background: #e4edf9;
-  padding: 5px 15px;
+  padding: 4px 12px;
   display: inline-block;
   font-weight: 600;
   margin-bottom: 10px;
+  border-left: 3px solid #149ddd;
+  letter-spacing: 0.02em;
+  color: #173b6c;
 }
 
 .resume .resume-item ul {
@@ -1232,12 +1251,15 @@ section {
   color: #1f2d3d;
   background: transparent;
   border-radius: 4px;
+  transition: background 0.2s ease-in-out, color 0.2s ease-in-out;
+  border-left: 3px solid transparent;
 }
 
 .about #list-tab .list-group-item.active,
 .about #list-tab .list-group-item:hover {
   background: #0b5d87;
   color: #fff;
+  border-left-color: #149ddd;
 }
 
 .about #list-tab .list-group-item:focus-visible {
@@ -1255,9 +1277,15 @@ section {
   padding: 8px 14px;
   line-height: 1.6;
   color: #1f2d3d;
+  transition: background 0.2s ease-in-out, color 0.2s ease-in-out;
 }
 
-.about .tab-content .list-group-item:hover,
+.about .tab-content .list-group-item:hover {
+  background: #0b5d87;
+  color: #fff;
+  transition: background 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
 .about .tab-content .list-group-item:focus,
 .about .tab-content .list-group-item:focus-visible,
 .about .tab-content .list-group-item.active {
@@ -1270,6 +1298,11 @@ section {
 .about .tab-content .list-group-item a:focus,
 .about .tab-content .list-group-item a:focus-visible {
   color: #0f6f9f;
+}
+
+.about .tab-content .list-group-item:hover a,
+.about .tab-content .list-group-item:hover a:hover {
+  color: #a8d8f0;
 }
 
 /*--------------------------------------------------------------
